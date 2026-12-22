@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskEasy - Mes tâches</title>
+    <link rel="stylesheet" href="../css/style.css">
+<body>
+
+    <header>
+        <a class="logo" href="../index.html">
+            Task<span>Easy</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="tasks.html">Mes tâches</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="center">
+            <p class="tag">MON ESPACE DE TRAVAIL</p>
+            <h2>Gestion de mes <span>tâches</span></h2>
+            <p class="desc">
+                Organisez vos devoirs, vos travaux pratiques
+                et vos projets universitaires.
+            </p>
+        </section>
+
+        <section>
+            <h2>Ajouter une tâche</h2>
+
+            <form id="task-form">
+
+                <label for="titre">Titre de la tâche :</label>
+                <input type="text" id="titre" name="titre"
+                       placeholder="Exemple : TP JavaScript">
+
+                <br><br>
+
+                <label for="matiere">Matière :</label>
+                <input type="text" id="matiere" name="matiere"
+                       placeholder="Exemple : Développement Web">
+
+                <br><br>
+
+                <label for="priorite">Priorité :</label>
+                <select id="priorite" name="priorite">
+                    <option value="haute">Haute</option>
+                    <option value="moyenne" selected>Moyenne</option>
+                    <option value="basse">Basse</option>
+                </select>
+
+                <br><br>
+
+                <label for="date-limite">Date limite :</label>
+                <input type="date" id="date-limite"
+                       name="date_limite">
+
+                <br><br>
+
+                <button type="submit" id="add-task">
+                    Ajouter une tâche
+                </button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Liste de mes tâches</h2>
+
+            <div id="task-list">
+                <!-- Étudiant C ajoutera ici les tâches avec JavaScript -->
+            </div>
+        </section>
+
+        <section>
+            <h2>Mes tâches archivées</h2>
+
+            <div id="archived-tasks">
+                <!-- Les tâches archivées seront affichées ici -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div>
+            <div class="footerlogo">Task<span>Easy</span></div>
+            <p>Organisez vos études avec simplicité.</p>
+        </div>
+
+        <p>© 2026-2027 TaskEasy</p>
+    </footer>
+
+</body>
+</html>
